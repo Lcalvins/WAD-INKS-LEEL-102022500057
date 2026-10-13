@@ -51,9 +51,6 @@ if (isset($_GET['edit'])) {
         <ul class="sidebar-menu">
             <li><a href="index.php">📊 Dashboard</a></li>
             <li><a href="kamar.php" class="active">🖈 Modul Kamar</a></li>
-            <li><a href="penghuni.php">👥 Modul Penghuni</a></li>
-            <li><a href="housekeeper.php">🧹 Modul Housekeeper</a></li>
-            <li><a href="inventaris.php">📦 Modul Inventaris</a></li>
         </ul>
     </div>
 
@@ -68,7 +65,7 @@ if (isset($_GET['edit'])) {
             </div>
             <div class="user-profile">
                 <div class="user-avatar">A</div>
-                <span style="font-size: 0.875rem; font-weight: 600;">Admin Kos</span>
+                <span style="font-size: 0.875rem; font-weight: 600;">Admin / Leel</span>
             </div>
         </div>
 
