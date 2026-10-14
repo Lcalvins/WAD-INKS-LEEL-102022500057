@@ -51,6 +51,7 @@ if (isset($_GET['edit'])) {
         <ul class="sidebar-menu">
             <li><a href="index.php">📊 Dashboard</a></li>
             <li><a href="kamar.php" class="active">🖈 Modul Kamar</a></li>
+            <li><a href="penghuni.php">👥 Modul Penghuni</a></li>
         </ul>
     </div>
 
