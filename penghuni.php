@@ -44,15 +44,15 @@ if (isset($_GET['edit'])) {
 </head>
 <body>
 
-    <!-- Sidebar Navigasi -->
     <div class="sidebar">
-        <div class="brand">🏢 Manajemen Kos</div>
-        <ul class="sidebar-menu">
-            <li><a href="index.php">📊 Dashboard</a></li>
-            <li><a href="kamar.php">🖈 Modul Kamar</a></li>
-            <li><a href="penghuni.php" class="active">👥 Modul Penghuni</a></li>
-        </ul>
-    </div>
+    <div class="brand">🏢 Manajemen Kos</div>
+    <ul class="sidebar-menu">
+        <li><a href="index.php">📊 Dashboard</a></li>
+        <li><a href="kamar.php">🖈 Modul Kamar</a></li>
+        <li><a href="penghuni.php" class="active">👥 Modul Penghuni</a></li>
+        <li><a href="housekeeper.php">🧹 Modul Housekeeper</a></li>
+    </ul>
+</div>
 
     <!-- Main Content -->
     <div class="main-content">

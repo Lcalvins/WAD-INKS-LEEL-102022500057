@@ -2,8 +2,9 @@
 include 'koneksi.php';
 
 // Ambil statistik data dari database
-$total_kamar    = mysqli_fetch_assoc(mysqli_query($koneksi, "SELECT COUNT(*) as total FROM kamar"))['total'];
-$total_penghuni = mysqli_fetch_assoc(mysqli_query($koneksi, "SELECT COUNT(*) as total FROM penghuni"))['total'];
+$total_kamar       = mysqli_fetch_assoc(mysqli_query($koneksi, "SELECT COUNT(*) as total FROM kamar"))['total'];
+$total_penghuni    = mysqli_fetch_assoc(mysqli_query($koneksi, "SELECT COUNT(*) as total FROM penghuni"))['total'];
+$total_housekeeper = mysqli_fetch_assoc(mysqli_query($koneksi, "SELECT COUNT(*) as total FROM housekeeper"))['total'];
 ?>
 
 <!DOCTYPE html>
@@ -23,6 +24,7 @@ $total_penghuni = mysqli_fetch_assoc(mysqli_query($koneksi, "SELECT COUNT(*) as 
             <li><a href="index.php" class="active">📊 Dashboard</a></li>
             <li><a href="kamar.php">🖈 Modul Kamar</a></li>
             <li><a href="penghuni.php">👥 Modul Penghuni</a></li>
+            <li><a href="housekeeper.php">🧹 Modul Housekeeper</a></li>
         </ul>
     </div>
 
@@ -53,6 +55,11 @@ $total_penghuni = mysqli_fetch_assoc(mysqli_query($koneksi, "SELECT COUNT(*) as 
                 <div class="value"><?= $total_penghuni; ?></div>
                 <div class="subtext">Penyewa Aktif</div>
             </div>
+            <div class="stat-card">
+                <div class="label">Total Housekeeper</div>
+                <div class="value"><?= $total_housekeeper; ?></div>
+                <div class="subtext">Staff Kebersihan</div>
+            </div>
         </div>
 
         <!-- Access Modules Section -->
@@ -73,6 +80,15 @@ $total_penghuni = mysqli_fetch_assoc(mysqli_query($koneksi, "SELECT COUNT(*) as 
                     <h4>Modul Data Penghuni</h4>
                     <p>Pencatatan profil penyewa, nomor identitas KTP, dan kontak darurat.</p>
                     <a href="penghuni.php">Buka Modul Penghuni</a>
+                </div>
+            </div>
+
+            <div class="module-card">
+                <img src="https://images.unsplash.com/photo-1581578731548-c64695cc6952?w=400&auto=format&fit=crop&q=80" alt="Housekeeper">
+                <div class="card-body">
+                    <h4>Modul Housekeeper</h4>
+                    <p>Kelola penjaga kos, tugas kebersihan, dan area penanganan.</p>
+                    <a href="housekeeper.php">Buka Modul Housekeeper</a>
                 </div>
             </div>
         </div>
